@@ -3,5 +3,5 @@ Welcome to the assessment wiki!
 ### 使い方
 あなたの名前を入力して、診断ボタンを押してください。
 
-###　制約事項
+### 制約事項
 Chrome でしか動作しません。
